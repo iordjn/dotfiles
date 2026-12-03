@@ -1,6 +1,7 @@
 t.*
 .tests
 doc/tags
+doc/
 debug
 .repro
 foo.*
